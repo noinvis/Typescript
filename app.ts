@@ -93,5 +93,5 @@ const product1: Product = {
 console.log(product1);
 
 // 10. Tuple
-let userInfo: [number, string] = [25, "Bekzod"];
+let userInfo: [number, string] = [18, "Lazizbek"];
 // console.log(userInfo[0], userInfo[1]);
